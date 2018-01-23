@@ -5,8 +5,8 @@ libedax4pyは、edaxの主なコマンドをpythonから実行するためのpyt
 ### OS
 v0.1.0現在、libedax(Cライブラリ)のバイナリは以下のみ用意しています。
 
-*Mac OSX
-*Windows 32bit
+* Mac OSX
+* Windows 32bit
 
 libedax4py自体はlinuxやWindows 64bitでも使えるはずですので、libedaxをコンパイルすることができれば動くかもしれません。
 
